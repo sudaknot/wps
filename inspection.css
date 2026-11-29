@@ -283,20 +283,24 @@
     margin: 0 auto 25px;
 }
 
+
+
+
 .inspection-contact-link {
     display: inline-block;
-    padding: 12px 30px;
-    border: 1px solid #b18b37;
-    color: #292929;
+    padding: 13px 30px;
+    background-color: #d5a33c;
+    color: #24211b;
+    font-size: 1rem;
+    font-weight: 600;
     text-decoration: none;
-    font-size: 15px;
-    transition: background-color 0.2s ease, color 0.2s ease;
+    border: 1px solid #c39534;
+    border-radius: 2px;
+    transition: background-color 0.2s ease;
 }
 
 .inspection-contact-link:hover {
-    background-color: #ffba26;
-    border-color: #ffba26;
-    color: #292929;
+    background-color: #e2b653;
 }
 
 
