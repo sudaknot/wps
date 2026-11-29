@@ -17,15 +17,7 @@
     padding: 100px 7%;
     background-color: #f0f0f08c;
 }
-.section-eyebrow {
-display: block;
-    margin-bottom: 16px;
-    color: #a87917;
-    font-family: Arial, sans-serif;
-    font-size: 0.76rem;
-    font-weight: 600;
-    letter-spacing: 0.16em;
-}
+
 
 .tuning-intro-content {
     display: grid;
