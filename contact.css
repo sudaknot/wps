@@ -379,14 +379,24 @@ footer span {
         padding: 45px 22px 55px;
     }
 
-    .contact-hero h2 {
-        font-size: 2rem;
-    }
 
     .btn {
         font-size: 1rem;
         padding: 13px 22px;
     }
+
+     .contact-hero {
+        min-height: 200px;
+        padding: 45px 15px;
+    }
+
+    .contact-hero h2 {
+        font-size: 1.8rem;
+        white-space: nowrap;
+    }
+
+   
+
 
 }
 
