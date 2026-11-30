@@ -13,6 +13,9 @@ html, body {
     font-size: 1.5em;
 }
 
+.quick-links-label {
+    color: #a87917 !important;
+}
 
 .widget {
     background-color: #1a1919;
