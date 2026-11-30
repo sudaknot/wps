@@ -11,6 +11,15 @@
     color: #292929;
 }
 
+.section-eyebrow {
+    display: block;
+    margin-bottom: 16px;
+    color: #a87917;
+    font-family: Arial, sans-serif;
+    font-size: 0.76rem;
+    font-weight: 600;
+    letter-spacing: 0.16em;
+}
 .regulation-page * {
     box-sizing: border-box;
 }
