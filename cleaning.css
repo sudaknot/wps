@@ -479,7 +479,8 @@
 }
 
 .quick-links-label {
-    color: #a87917;
+    color: #a87917 !important;
+
     font-size: 11px;
     letter-spacing: 2.5px;
     font-weight: 600;
