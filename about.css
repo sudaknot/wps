@@ -155,11 +155,11 @@
    BOOKING BUTTON
 ======================================== */
 
-.about-button {
+.btn {
     margin-top: 32px;
 }
 
-.about-button .btn {
+.btn {
     display: inline-block;
 
     padding: 14px 30px;
@@ -183,7 +183,7 @@
         transform 0.2s ease;
 }
 
-.about-button .btn:hover {
+.btn:hover {
     background-color: #e2b653;
     color: #24211b;
 
