@@ -117,7 +117,7 @@
 }
 
 .repair-section-heading h2 {
-    font-size: 34px;
+     font-size: clamp(2rem, 3vw, 2.8rem);
     line-height: 1.2;
     display: inline-block;
     margin: 0 0 18px;
