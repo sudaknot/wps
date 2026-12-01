@@ -325,10 +325,17 @@
    LARGE DESKTOP
 ======================================== */
 
+/* ========================================
+   LARGE DESKTOP
+======================================== */
+
 @media (min-width: 1600px) {
 
     .about-section {
         max-width: 1450px;
+        margin: 0 auto;
+        padding-left: 60px;
+        padding-right: 60px;
         gap: 100px;
     }
 
@@ -337,7 +344,6 @@
     }
 
 }
-
 
 /* ========================================
    QUICK LINKS
