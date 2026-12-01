@@ -185,6 +185,11 @@
     row-gap: 38px;
 }
 
+.regulation-sign {
+    padding-top: 22px;
+    border-top: 1px solid #cfcac0;
+}
+
 .regulation-sign h3 {
     font-size: 23px;
     margin: 0 0 10px;
