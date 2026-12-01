@@ -10,6 +10,21 @@
     overflow: hidden;
     color: #292929;
 }
+
+.inspection-story-image {
+    width: 100%;
+    max-width: 850px;
+    height: 350px;
+    margin-top: 35px;
+    overflow: hidden;
+}
+
+.inspection-story-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
 .section-eyebrow {
     display: block;
     margin-bottom: 16px;
