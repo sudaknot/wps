@@ -585,10 +585,10 @@
 
 .quick-links-label {
     color: #a87917;
-    font-size: 11px;
     letter-spacing: 2.5px;
     font-weight: 600;
     margin-bottom: 12px;
+   font-size: clamp(1.05rem, 1.2vw, 1.2rem);
 }
 
 .quick-links-inner h2 {
