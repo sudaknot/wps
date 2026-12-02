@@ -123,9 +123,9 @@
 
     color: #514d48;
 
-    font-size: clamp(1.05rem, 1.4vw, 1.75rem);
+    font-size: clamp(1.05rem, 1.3vw, 1.75rem);
    
-    line-height: 1.8;
+    line-height: 1.4;
 }
 
 .about-text p:last-of-type {
