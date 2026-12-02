@@ -210,7 +210,7 @@
 
 .section-heading > p:not(.section-eyebrow) {
     margin: 0;
-    font-size: 1.15px;
+    font-size: 1.15rem;
     color: #514d48;
 }
 
@@ -468,7 +468,7 @@
     max-width: 680px;
     margin: 0 auto 30px;
     color: #514d48;
-    font-size: 1.15px;
+    font-size: 1.15rem;
 }
 
 
